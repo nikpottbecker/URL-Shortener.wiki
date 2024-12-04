@@ -8,7 +8,7 @@ Willkommen im Wiki des **URL-Shorteners von querf.de**! Hier findest du alles, w
 2. [Wie man den URL-Shortener nutzt](#wie-man-den-url-shortener-nutzt)
 3. [API-Dokumentation](#api-dokumentation)
 4. [FAQ](#faq)
-5. [Beitragen](#beitragen)
+5. [Beitragen](beitragen)
 6. [Lizenz](#lizenz)
 
 ---
