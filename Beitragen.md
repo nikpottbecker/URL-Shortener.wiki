@@ -1,4 +1,3 @@
-# Beitragen
 
 Wir begrüßen Beiträge zu unserem **URL-Shortener von querf.de**! Wenn du eine Idee zur Verbesserung des Projekts hast oder einen Fehler gefunden hast, kannst du ganz einfach mithelfen.
 
