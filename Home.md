@@ -9,7 +9,7 @@ Willkommen im Wiki des **URL-Shorteners von querf.de**! Hier findest du alles, w
 3. [API-Dokumentation](#api-dokumentation)
 4. [FAQ](#faq)
 5. [Beitragen](beitragen)
-6. [Lizenz](#lizenz)
+6. [Lizenz](lizenz)
 
 ---
 
